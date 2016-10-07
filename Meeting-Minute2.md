@@ -1,4 +1,4 @@
-## Project meeting minutes:
+#####  Project meeting minutes:
 
 Project Team CodeDebuggers Date 07, October 2016 Time 03:30 PM Mode Online (www.bitrix24.com) Topic Debugging 
 
