@@ -1,4 +1,4 @@
-BUG 1 – Player cannot reach betting limit.
+# BUG 1 – Player cannot reach betting limit.
 Limit set to be 0, but game ends with player still with $ 5 remaining. 
 1. Replication
 
