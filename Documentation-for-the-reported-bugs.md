@@ -1,6 +1,6 @@
 # BUG 1 – Player cannot reach betting limit.
 Limit set to be 0, but game ends with player still with $ 5 remaining. 
-1. Replication
+## 1. Replication
 
 Test Name	Set Balance Limit 0
 Use Case Tested:	Player.java
@@ -18,7 +18,7 @@ Test Data Table
 Player  Name	Fred	Fred	Fred	Fred	Fred
 Balance	25(after win)	$ 20  (after lose)	$ 20(after win)	$10 (after lose)	$5 (after lose)
 
-2. Simplification
+## 2. Simplification
  Error in player.java class
 Method	Parameters	Mutates	Returns
 Constructor	String name, Int age, Int balance	Check the name, age and balance of player should not be null.	Object reference.
@@ -29,18 +29,19 @@ takeBet	Int bet	Cheks the conditions for bet.	int
 receiveWinnings	Int winnings	If winnings less than 0 throw exception.	int
 tostring			Name, balance, limit
 
-3. Tracing
+## 3. Tracing
 Code with buggy behaviour
 Origin of code is in line no 59. Below is the screen shot which shows the code with origin of bug and output where game ends when player balance is $ 5. 
 
 ScreenShot of Code and Output which shows buggy behaviour.
 
- 
+ ![abc](C:\Users\Hp\Desktop\b1.png)
 
-4. Resolution
+## 4. Resolution
 
 Code and output after eradicated bug.
  
+
 Test Name	Set Balance Limit 0
 Use Case Tested:	Player.java
 Test Description:	Game will over when the player balance goes to 0.
